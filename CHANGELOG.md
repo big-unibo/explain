@@ -1,3 +1,29 @@
+## [1.1.186](https://github.com/big-unibo/explain/compare/1.1.185...1.1.186) (2026-12-18)
+
+### Dependency updates
+
+* **deps:** update dependency scikit-learn-extra to v0.3.1 ([#632](https://github.com/big-unibo/explain/issues/632)) ([b2b876e](https://github.com/big-unibo/explain/commit/b2b876e46096b1b6eda0b46b6f619622e2267862))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.159 ([#624](https://github.com/big-unibo/explain/issues/624)) ([64a6eb8](https://github.com/big-unibo/explain/commit/64a6eb89c067284de8b8b94251f2f53a30c2d92b))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.160 ([#626](https://github.com/big-unibo/explain/issues/626)) ([56f79d9](https://github.com/big-unibo/explain/commit/56f79d982e124caaee77455f13fe29dac827749a))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.161 ([#630](https://github.com/big-unibo/explain/issues/630)) ([68fbe09](https://github.com/big-unibo/explain/commit/68fbe09cf0928b52ca0f4ccb81ef28c66f28234e))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.162 ([#634](https://github.com/big-unibo/explain/issues/634)) ([c83999e](https://github.com/big-unibo/explain/commit/c83999ee6ba5d7dc52edccdd4ac2dd3f185f5101))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.163 ([#635](https://github.com/big-unibo/explain/issues/635)) ([26814d6](https://github.com/big-unibo/explain/commit/26814d6e49e197fa5b350bad573e918cc6cef50e))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.166 ([#636](https://github.com/big-unibo/explain/issues/636)) ([d8ff406](https://github.com/big-unibo/explain/commit/d8ff40606822cbca0f3834a248535c51f16a96ba))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.167 ([#637](https://github.com/big-unibo/explain/issues/637)) ([c1d20e2](https://github.com/big-unibo/explain/commit/c1d20e276d76dc4ec0d1946697b3d46c8f628821))
+* **deps:** update dependency sqlalchemy to v2.0.58 ([#625](https://github.com/big-unibo/explain/issues/625)) ([4340569](https://github.com/big-unibo/explain/commit/4340569feac774fffeda4cfdb1daa30bb1574e50))
+* **deps:** update dependency sqlalchemy to v2.0.59 ([#631](https://github.com/big-unibo/explain/issues/631)) ([6692bf0](https://github.com/big-unibo/explain/commit/6692bf0f1e6af9c9ea9f805f99f9e6077f6151b0))
+* **deps:** update node.js to 26.14 ([#628](https://github.com/big-unibo/explain/issues/628)) ([5bc634e](https://github.com/big-unibo/explain/commit/5bc634e12682a6d5a8b34045915dcaadf1177032))
+* **deps:** update node.js to 26.15 ([#633](https://github.com/big-unibo/explain/issues/633)) ([470ebce](https://github.com/big-unibo/explain/commit/470ebce0eaa0db124ad0d3bc78f58325ee4225c7))
+
+### Bug Fixes
+
+* **deps:** update dependency io.github.cdimascio:dotenv-kotlin to v6.6.0 ([#638](https://github.com/big-unibo/explain/issues/638)) ([7dac88a](https://github.com/big-unibo/explain/commit/7dac88a119b96e996f1f377af3d359184dd85125))
+
+### Build and continuous integration
+
+* **deps:** update actions/setup-node action to v7.2.0 ([#629](https://github.com/big-unibo/explain/issues/629)) ([25b8a9a](https://github.com/big-unibo/explain/commit/25b8a9ac3eca15445696d573ce7d6cee816ddf64))
+* **deps:** update dependency java-jdk to v17.0.21+100000002 ([#627](https://github.com/big-unibo/explain/issues/627)) ([ac959b5](https://github.com/big-unibo/explain/commit/ac959b52d47e0bf37b973979a81348d852726c00))
+
 ## [1.1.185](https://github.com/big-unibo/explain/compare/1.1.184...1.1.185) (2026-11-12)
 
 ### Bug Fixes
