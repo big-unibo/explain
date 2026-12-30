@@ -1,3 +1,13 @@
+## [1.1.188](https://github.com/big-unibo/explain/compare/1.1.187...1.1.188) (2026-12-30)
+
+### Dependency updates
+
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.168 ([#640](https://github.com/big-unibo/explain/issues/640)) ([bbecb1b](https://github.com/big-unibo/explain/commit/bbecb1b14d6a19a7bf57a2ed95e9e46aadcca9fb))
+
+### Bug Fixes
+
+* **deps:** update dependency edu.stanford.nlp:stanford-corenlp to v4.6.1 ([#642](https://github.com/big-unibo/explain/issues/642)) ([10c67cb](https://github.com/big-unibo/explain/commit/10c67cbb44ba63eaa6dca38457c7dbaee43a6376))
+
 ## [1.1.187](https://github.com/big-unibo/explain/compare/1.1.186...1.1.187) (2026-12-19)
 
 ### Bug Fixes
